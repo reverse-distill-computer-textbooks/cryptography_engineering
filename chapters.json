@@ -1,0 +1,127 @@
+[
+  {
+    "file": "chapters/guide.md",
+    "title": "Reading map",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · The Context of Cryptography",
+    "part": "I · Introduction"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Introduction to Cryptography",
+    "part": "I · Introduction"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Block Ciphers",
+    "part": "II · Message Security"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Block Cipher Modes",
+    "part": "II · Message Security"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Hash Functions",
+    "part": "II · Message Security"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Message Authentication Codes",
+    "part": "II · Message Security"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · The Secure Channel",
+    "part": "II · Message Security"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Implementation Issues (I)",
+    "part": "II · Message Security"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Generating Randomness",
+    "part": "III · Key Negotiation"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Primes",
+    "part": "III · Key Negotiation"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Diffie-Hellman",
+    "part": "III · Key Negotiation"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · RSA",
+    "part": "III · Key Negotiation"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Introduction to Cryptographic Protocols",
+    "part": "III · Key Negotiation"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Key Negotiation",
+    "part": "III · Key Negotiation"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · Implementation Issues (II)",
+    "part": "III · Key Negotiation"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16 · The Clock",
+    "part": "IV · Key Management"
+  },
+  {
+    "file": "chapters/17.md",
+    "title": "17 · Key Servers",
+    "part": "IV · Key Management"
+  },
+  {
+    "file": "chapters/18.md",
+    "title": "18 · The Dream of PKI",
+    "part": "IV · Key Management"
+  },
+  {
+    "file": "chapters/19.md",
+    "title": "19 · PKI Reality",
+    "part": "IV · Key Management"
+  },
+  {
+    "file": "chapters/20.md",
+    "title": "20 · PKI Practicalities",
+    "part": "IV · Key Management"
+  },
+  {
+    "file": "chapters/21.md",
+    "title": "21 · Storing Secrets",
+    "part": "IV · Key Management"
+  },
+  {
+    "file": "chapters/22.md",
+    "title": "22 · Standards and Patents",
+    "part": "V · Miscellaneous"
+  },
+  {
+    "file": "chapters/23.md",
+    "title": "23 · Involving Experts",
+    "part": "V · Miscellaneous"
+  },
+  {
+    "file": "chapters/labs.md",
+    "title": "Paired Python and Rust labs",
+    "part": "Practice"
+  }
+]

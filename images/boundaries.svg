@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 280" role="img" aria-labelledby="title desc">
+<title id="title">Three layers to check in a cryptographic system</title>
+<desc id="desc">Threat model defines a security property; a verified protocol enforces it; operations preserve it across time and changes.</desc>
+<rect width="750" height="280" rx="18" fill="#eef5f9"/>
+<g font-family="system-ui, sans-serif" text-anchor="middle" fill="#153048">
+<text x="375" y="53" font-size="31" font-weight="700">From property to practice</text>
+<g fill="#fff" stroke="#6f95a4" stroke-width="2">
+<rect x="27" y="93" width="200" height="117" rx="14"/>
+<rect x="275" y="93" width="200" height="117" rx="14"/>
+<rect x="523" y="93" width="200" height="117" rx="14"/>
+</g>
+<g font-size="22" font-weight="700">
+<text x="127" y="138">Threat model</text><text x="375" y="138">Protocol</text><text x="623" y="138">Operations</text>
+</g>
+<g font-size="16">
+<text x="127" y="173">What must hold?</text><text x="375" y="173">What gets checked?</text><text x="623" y="173">How does it age?</text>
+</g>
+<text x="375" y="250" font-size="17">A strong primitive cannot replace the other layers.</text>
+</g>
+<path d="M234 152h32m-11-8 11 8-11 8m227-8h32m-11-8 11 8-11 8" stroke="#13687b" stroke-width="3" fill="none"/>
+</svg>
