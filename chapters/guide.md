@@ -1,6 +1,8 @@
 # Reading map
 
-The [publisher's contents](https://catalogimages.wiley.com/images/db/pdf/9780470474242.toc.pdf) fixes the scope: Wiley 2010, ISBN 9780470474242, five parts and 23 chapters. The numbering lets you move between book and guide; each explanation and study exercise is original.
+The [publisher's contents](https://catalogimages.wiley.com/images/db/pdf/9780470474242.toc.pdf) fixes the scope: Wiley 2010, ISBN 9780470474242, five parts and 23 chapters. These notes are written to be studied on their own: each chapter teaches its topics in full, with definitions, derivations, worked examples checked by running code, common exam traps, and practice questions with complete solutions. The book is the reference: its section numbering is kept, so you can look up any topic there for the authors' own discussion. Every explanation and exercise here is original.
+
+Each chapter file follows the same pattern: learning goals, the book's numbered sections in order, worked examples, a "Common mistakes / exam traps" list, a summary, and practice questions. Work the practice questions before reading the solutions.
 
 ![Diagram linking requirements, verified mechanisms, and the full key lifecycle](../images/boundaries.svg)
 
